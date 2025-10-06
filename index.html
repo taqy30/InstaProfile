@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Profile</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="logo">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Instagram_logo.svg/2560px-Instagram_logo.svg.png"
+            alt="Instagram Logo"
+            class="logo-full"
+          />
+          <i class="fab fa-instagram logo-icon"></i>
+        </div>
+        <nav class="sidebar-nav">
+          <ul>
+            <li class="nav-item active">
+              <i class="fas fa-home"></i>
+              <span>Beranda</span>
+            </li>
+            <li class="nav-item">
+              <i class="fas fa-search"></i>
+              <span>Cari</span>
+            </li>
+            <li class="nav-item">
+              <i class="far fa-compass"></i>
+              <span>Jelajahi</span>
+            </li>
+            <li class="nav-item">
+              <i class="fas fa-film"></i>
+              <span>Reels</span>
+            </li>
+            <li class="nav-item">
+              <i class="far fa-paper-plane"></i>
+              <span>Pesan</span>
+              <span class="notif">2</span>
+            </li>
+            <li class="nav-item">
+              <i class="far fa-heart"></i>
+              <span>Notifikasi</span>
+            </li>
+            <li class="nav-item">
+              <i class="far fa-plus-square"></i>
+              <span>Buat</span>
+            </li>
+            <li class="nav-item">
+              <div class="profile-avatar-small" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRNnYKYatFi42bBjAGk7osRmcSY4pWzuEFwrK0xZA3B9Z5Os2VC0UI_dcNtPCeeUsiStU8T53Bnht3aQUN71SmeJPafle6t955expUx5y0LQ'); background-size: cover; background-position: center;"></div>
+              <span>Profil</span>
+          </li>
+        </ul>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="nav-item">
+            <i class="fas fa-bars"></i>
+            <span>Lainnya</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Mobile Bottom Navigation -->
+      <nav class="bottom-nav">
+        <i class="fas fa-home"></i>
+        <i class="fas fa-search"></i>
+        <i class="far fa-plus-square"></i>
+        <i class="fas fa-film"></i>
+        <div class="profile-avatar-small" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRNnYKYatFi42bBjAGk7osRmcSY4pWzuEFwrK0xZA3B9Z5Os2VC0UI_dcNtPCeeUsiStU8T53Bnht3aQUN71SmeJPafle6t955expUx5y0LQ'); background-size: cover; background-position: center;"></div>
+      </nav>
+
+      <!-- Main Content -->
+      <main>
+        <!-- Profile Header -->
+        <header class="profile-header">
+          <div class="profile-pic-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRNnYKYatFi42bBjAGk7osRmcSY4pWzuEFwrK0xZA3B9Z5Os2VC0UI_dcNtPCeeUsiStU8T53Bnht3aQUN71SmeJPafle6t955expUx5y0LQ" alt="Profile Picture" class="profile-pic" />
+          </div>
+          <div class="profile-info">
+            <div class="profile-top">
+              <h2 id="username">taqqna_</h2>
+              <button id="editProfileBtn" class="btn-edit">Edit profil</button>
+              <button class="btn-view-archive">Lihat arsip</button>
+              <button class="btn-settings"><i class="fas fa-cog"></i></button>
+            </div>
+            <div class="profile-stats">
+              <div class="stat">
+                <span class="stat-value">12</span>
+                <span class="stat-label">postingan</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">1.234</span>
+                <span class="stat-label">pengikut</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">890</span>
+                <span class="stat-label">mengikuti</span>
+              </div>
+            </div>
+            <div class="profile-bio">
+              <p class="bio-name"><strong>Taqy</strong></p>
+              <p id="profileDesc" class="bio-text">Programmer 💻<br>Code, Create, Innovate 🚀<br>📍 Jakarta, Indonesia</p>
+            </div>
+          </div>
+        </header>
+
+        <!-- Mobile Stats (only visible on mobile) -->
+        <section class="mobile-stats">
+          <div class="mobile-stat">
+            <span class="mobile-stat-value">12</span>
+            <span class="mobile-stat-label">postingan</span>
+          </div>
+          <div class="mobile-stat">
+            <span class="mobile-stat-value">1.234</span>
+            <span class="mobile-stat-label">pengikut</span>
+          </div>
+          <div class="mobile-stat">
+            <span class="mobile-stat-value">890</span>
+            <span class="mobile-stat-label">mengikuti</span>
+          </div>
+        </section>
+
+        <!-- Mobile Bio (only visible on mobile) -->
+        <section class="mobile-bio">
+          <p class="bio-name"><strong>Taqy</strong></p>
+          <p class="bio-text">Programmer 💻<br>Code, Create, Innovate 🚀<br>📍 Jakarta, Indonesia</p>
+        </section>
+
+        <!-- Highlights Section -->
+        <section class="highlights">
+          <div class="highlight" onclick="openHighlight(1)">
+            <div class="highlight-circle">
+              <img
+                src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=150&h=150&fit=crop"
+                alt="Highlight 1"
+              />
+            </div>
+            <p>Makanan</p>
+          </div>
+          <div class="highlight" onclick="openHighlight(2)">
+            <div class="highlight-circle">
+              <img
+                src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=150&h=150&fit=crop"
+                alt="Highlight 2"
+              />
+            </div>
+            <p>Travel</p>
+          </div>
+          <div class="highlight" onclick="openHighlight(3)">
+            <div class="highlight-circle">
+              <img
+                src="https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?w=150&h=150&fit=crop"
+                alt="Highlight 3"
+              />
+            </div>
+            <p>Nature</p>
+          </div>
+          <div class="highlight" onclick="openHighlight(4)">
+            <div class="highlight-circle">
+              <img
+                src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=150&h=150&fit=crop"
+                alt="Highlight 4"
+              />
+            </div>
+            <p>Hobi</p>
+          </div>
+          <div class="highlight add-highlight">
+            <div class="highlight-circle-add">
+              <i class="fas fa-plus"></i>
+            </div>
+            <p>Baru</p>
+          </div>
+        </section>
+
+        <!-- Tabs -->
+        <div class="profile-tabs">
+          <div class="tab active" data-tab="posts">
+            <i class="fas fa-th"></i>
+            <span>POSTINGAN</span>
+          </div>
+          <div class="tab" data-tab="reels">
+            <i class="fas fa-film"></i>
+            <span>REELS</span>
+          </div>
+          <div class="tab" data-tab="tagged">
+            <i class="far fa-user"></i>
+            <span>DITANDAI</span>
+          </div>
+        </div>
+
+        <!-- Posts Section -->
+        <section class="posts-grid" id="postsTab">
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600')">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600" alt="Post 1" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 234</span>
+                <span><i class="fas fa-comment"></i> 12</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600')">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600" alt="Post 2" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 567</span>
+                <span><i class="fas fa-comment"></i> 45</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?w=600')">
+            <img src="https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?w=600" alt="Post 3" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 892</span>
+                <span><i class="fas fa-comment"></i> 67</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=600')">
+            <img src="https://images.unsplash.com/photo-1511367461989-f85a21fda167?w=600" alt="Post 4" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 421</span>
+                <span><i class="fas fa-comment"></i> 23</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600')">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600" alt="Post 5" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 678</span>
+                <span><i class="fas fa-comment"></i> 34</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600')">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600" alt="Post 6" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 1.2K</span>
+                <span><i class="fas fa-comment"></i> 89</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600')">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600" alt="Post 7" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 543</span>
+                <span><i class="fas fa-comment"></i> 28</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=600')">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=600" alt="Post 8" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 987</span>
+                <span><i class="fas fa-comment"></i> 54</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600')">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Post 9" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 765</span>
+                <span><i class="fas fa-comment"></i> 41</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600')">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="Post 10" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 1.5K</span>
+                <span><i class="fas fa-comment"></i> 92</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=600')">
+            <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?w=600" alt="Post 11" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 632</span>
+                <span><i class="fas fa-comment"></i> 37</span>
+              </div>
+            </div>
+          </div>
+          <div class="post" onclick="openPostModal('https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=600')">
+            <img src="https://images.unsplash.com/photo-1505142468610-359e7d316be0?w=600" alt="Post 12" />
+            <div class="post-overlay">
+              <div class="post-stats">
+                <span><i class="fas fa-heart"></i> 854</span>
+                <span><i class="fas fa-comment"></i> 48</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Reels Section (Hidden by default) -->
+        <section class="posts-grid" id="reelsTab" style="display: none;">
+          <div class="empty-state">
+            <i class="far fa-images"></i>
+            <p>Belum ada Reels</p>
+          </div>
+        </section>
+
+        <!-- Tagged Section (Hidden by default) -->
+        <section class="posts-grid" id="taggedTab" style="display: none;">
+          <div class="empty-state">
+            <i class="far fa-user"></i>
+            <p>Belum ada foto yang ditandai</p>
+          </div>
+        </section>
+      </main>
+
+      <!-- Modal for Profile Editing -->
+      <div id="editProfileModal" class="modal">
+        <div class="modal-content modal-profile">
+          <div class="modal-header">
+            <button class="close-modal" onclick="closeEditModal()"><i class="fas fa-times"></i></button>
+            <h3>Edit Profil</h3>
+          </div>
+          <form id="profileForm">
+            <div class="form-group">
+              <label for="usernameInput">Username</label>
+            <input type="text" id="usernameInput" value="taqqna_" />
+            </div>
+            <div class="form-group">
+              <label for="nameInput">Nama</label>
+              <input type="text" id="nameInput" value="Taqy" />
+            </div>
+            <div class="form-group">
+              <label for="descInput">Bio</label>
+              <textarea id="descInput" rows="4">Programmer 💻
+Code, Create, Innovate 🚀
+📍 Jakarta, Indonesia</textarea>
+            </div>
+            <button type="submit" class="btn-submit">Simpan</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Modal for Post Viewing -->
+      <div id="postModal" class="modal">
+        <div class="modal-content modal-post">
+          <button class="close-modal" onclick="closePostModal()"><i class="fas fa-times"></i></button>
+          <div class="post-modal-layout">
+            <div class="post-image-container">
+          <img id="postModalImg" src="" alt="Post Full" />
+            </div>
+            <div class="post-details">
+              <div class="post-header">
+                <div class="profile-avatar-small" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRNnYKYatFi42bBjAGk7osRmcSY4pWzuEFwrK0xZA3B9Z5Os2VC0UI_dcNtPCeeUsiStU8T53Bnht3aQUN71SmeJPafle6t955expUx5y0LQ'); background-size: cover; background-position: center;"></div>
+                <span class="post-username">taqqna_</span>
+                <button class="btn-options"><i class="fas fa-ellipsis-h"></i></button>
+              </div>
+              <div class="post-comments">
+                <div class="comment">
+                  <div class="profile-avatar-small" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRNnYKYatFi42bBjAGk7osRmcSY4pWzuEFwrK0xZA3B9Z5Os2VC0UI_dcNtPCeeUsiStU8T53Bnht3aQUN71SmeJPafle6t955expUx5y0LQ'); background-size: cover; background-position: center;"></div>
+                  <div class="comment-content">
+                    <span class="comment-username">taqqna_</span>
+                    <span class="comment-text">Foto yang indah! 🌟</span>
+                  </div>
+                </div>
+              </div>
+              <div class="post-actions">
+                <div class="action-buttons">
+                  <button><i class="far fa-heart"></i></button>
+                  <button><i class="far fa-comment"></i></button>
+                  <button><i class="far fa-paper-plane"></i></button>
+                </div>
+                <button class="btn-bookmark"><i class="far fa-bookmark"></i></button>
+              </div>
+              <div class="post-likes">
+                <strong>1.234 suka</strong>
+              </div>
+              <div class="post-time">
+                2 JAM YANG LALU
+              </div>
+              <div class="add-comment">
+                <input type="text" placeholder="Tambahkan komentar..." />
+                <button class="btn-post-comment">Posting</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
